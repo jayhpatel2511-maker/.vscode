@@ -1,0 +1,16 @@
+# Generated Python files and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Windows/macOS folder metadata
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Local credentials and environment configuration
+.env
+.env.*
+!.env.example
